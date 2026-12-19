@@ -1,0 +1,287 @@
+{
+  "site": {
+    "name": "Epoxy Master Academy Assam",
+    "brandShort": "Epoxy Master Academy",
+    "tagline": "The Most Trusted Epoxy Training Academy In India",
+    "courseTagline": "The most trusted epoxy training academy"
+  },
+  "header": {
+    "joinCta": "JOIN EPOXY MASTER",
+    "backToHome": "Back to Home",
+    "languageLabel": "Language",
+    "branchLabel": "Select Branch"
+  },
+  "hero": {
+    "chatWithUs": "Chat with us",
+    "marquee": [
+      "1000+ Satisfied Students",
+      "99% Students Success",
+      "Lifetime Support",
+      "100% Money-Back Guarantee",
+      "Hands-On Training",
+      "Business Guidance"
+    ]
+  },
+  "stats": {
+    "eyebrow": "INTRODUCING",
+    "title": "EPOXY MASTER",
+    "subtitle": "A complete step-by-step training course for building a profitable coatings business from the ground up.",
+    "items": [
+      {
+        "value": "250+",
+        "label": "TOTAL VIDEOS",
+        "description": "In-depth, step-by-step instructions on various epoxy floors.",
+        "starDescription": ""
+      },
+      {
+        "value": "3,000+",
+        "label": "SQ. FT. COATED",
+        "description": "Get hands-on experience with real-world coating projects.",
+        "starDescription": ""
+      },
+      {
+        "value": "15+",
+        "label": "SYSTEMS COVERED",
+        "description": "Gain understanding of different coating systems.",
+        "starDescription": ""
+      },
+      {
+        "value": "comments",
+        "label": "ACTIVE COMMUNITY",
+        "description": "Get access to community support and discussions.",
+        "starDescription": ""
+      },
+      {
+        "value": "3,547+",
+        "label": "PEOPLE TRAINED",
+        "description": "Learn alongside thousands of successful students.",
+        "starDescription": "*Includes paid and complimentary students."
+      },
+      {
+        "value": "2026",
+        "label": "UPDATES",
+        "description": "Regular updates with the latest coating techniques.",
+        "starDescription": ""
+      },
+      {
+        "value": "₹3,578",
+        "label": "AVG. EARNED PER JOB",
+        "description": "Unlock financial success through training.",
+        "starDescription": ""
+      },
+      {
+        "value": "Up to 40%",
+        "label": "DISCOUNT",
+        "description": "Exclusive discounts on Epoxy products.",
+        "starDescription": ""
+      }
+    ]
+  },
+  "landing": {
+    "ourCourse": "Our Course",
+    "masterEyebrow": "WORDS FROM THE EXPERT",
+    "masterHeading": "Listen from our Master",
+    "masterSubtitle": "Real insights and guidance straight from India's leading epoxy craftsman.",
+    "workshopHeading": "Workshop Gallery",
+    "traditionHeading": "Tradition Gallery",
+    "successHeading": "Student Success Stories"
+  },
+  "projects": {
+    "eyebrow": "OUR WORKS",
+    "heading": "Explore Our Latest Projects",
+    "detailEyebrow": "SHOWCASING SMILES AND SUCCESSFUL SPACES",
+    "detailHeading": "Real results. Real smiles. Real transformations.",
+    "backToProjects": "Back to Projects",
+    "locationLabel": "Location",
+    "areaLabel": "Area Coated",
+    "systemLabel": "System Used",
+    "durationLabel": "Duration",
+    "highlightsTitle": "Project Highlights",
+    "enrollCta": "Enroll in Masterclass"
+  },
+  "featuredCourse": {
+    "badge": "MOST POPULAR",
+    "title": "4 Days Epoxy Masterclass",
+    "subtitle": "Professional Epoxy Application Training with Theory & Hands-on Practical.",
+    "durationLabel": "Duration:",
+    "durationValue": "4 Days",
+    "gst": "+ GST",
+    "planHighlights": "Plan Highlights",
+    "topicsTitle": "Topics:",
+    "moreTopics": "+ {{count}} more topics",
+    "viewCourse": "View Course →",
+    "highlights": [
+      "For Beginners & Applicators",
+      "This course is specially designed for beginners, applicators, contractors, and individuals looking to start their career in epoxy flooring.",
+      "3 Days Hands-On Training + 1 Days Hands-On Practice.",
+      "Limited Seat Available"
+    ],
+    "topics": [
+      "Tools Knowledge",
+      "Basic Surface Preparation",
+      "Single Colour Epoxy Floor",
+      "Metallic Floor Application",
+      "3D Digital Floor Application",
+      "Pearl Floor Application",
+      "Glitter Floor Application",
+      "Table / Counter Top",
+      "Practical Demonstration",
+      "Mobile Application Support",
+      "Daily Theory Session",
+      "Daily Practical Session",
+      "1 Day Dedicated Practical Training",
+      "Certificate of Completion"
+    ]
+  },
+  "benefits": {
+    "heading": "What You Get",
+    "items": [
+      "All materials and kits provided",
+      "Hands-on experience with expert guidance",
+      "Lifetime support for doubt clarification",
+      "Job opportunities after training",
+      "Certificate upon completion",
+      "Business setup guidance",
+      "Learning platform support",
+      "Business partner scope"
+    ]
+  },
+  "whyCourse": {
+    "heading": "Why Take Our Course?",
+    "items": [
+      {
+        "title": "Expert Training",
+        "description": "Learn from India's most experienced epoxy professionals with years of industry expertise"
+      },
+      {
+        "title": "Hands-On Practice",
+        "description": "Get real-world experience with live projects and practical training sessions"
+      },
+      {
+        "title": "Lifetime Support",
+        "description": "Ongoing guidance and doubt clarification even after course completion"
+      },
+      {
+        "title": "Industry Certificate",
+        "description": "Receive recognized certification to boost your professional credibility"
+      },
+      {
+        "title": "Business Setup Help",
+        "description": "Get guidance on starting your own epoxy business and finding clients"
+      },
+      {
+        "title": "Affordable Pricing",
+        "description": "Quality training at competitive prices with all materials included"
+      }
+    ]
+  },
+  "specialities": {
+    "heading": "Our Specialities",
+    "items": [
+      "Knowledgeable team of professionals",
+      "Complete client satisfaction",
+      "Affordable pricing with quality products",
+      "Customized solutions for every project",
+      "Pan-India services available",
+      "Low price guarantee",
+      "Transparent, ethical business policies",
+      "Wide connectivity and happy clients"
+    ]
+  },
+  "faq": {
+    "heading": "FREQUENTLY ASKED QUESTIONS",
+    "items": [
+      {
+        "question": "How is this different from in-person training?",
+        "answer": "Structured online modules, updated techniques, and lifetime access to training resources."
+      },
+      {
+        "question": "Is there still demand for installers?",
+        "answer": "Yes. Demand keeps growing with wider adoption of modern flooring and coatings."
+      },
+      {
+        "question": "Is it suitable for beginners?",
+        "answer": "Absolutely. The course starts with fundamentals and moves to advanced techniques."
+      }
+    ]
+  },
+  "contact": {
+    "eyebrow": "GET IN TOUCH",
+    "heading": "Let’s Talk Epoxy",
+    "description": "Questions about a course, materials, or a project on site? Reach out any way you like.",
+    "chatOnWhatsapp": "Chat on WhatsApp",
+    "requestCallback": "Request a Service Callback",
+    "visitUs": "Visit us",
+    "callUs": "Call us",
+    "emailUs": "Email us"
+  },
+  "shop": {
+    "heading": "Everything you need to start coating",
+    "cta": "Shop Now →"
+  },
+  "footer": {
+    "links": {
+      "studentsLogin": "Students Login",
+      "termsOfUse": "Terms of Use",
+      "disclaimer": "Disclaimer",
+      "privacyPolicy": "Privacy Policy",
+      "cookiePolicy": "Cookie Policy",
+      "refundPolicy": "Refund Policy",
+      "coverage": "Coverage",
+      "careers": "Careers"
+    },
+    "followUs": "Follow us",
+    "helplineLabel": "For any inquiry, Helpline No:",
+    "copyright": "Copyright 2026 Epoxy Products LLC",
+    "trademark": "Epoxy Master® is a registered trademark of Epoxy Products LLC.",
+    "disclaimerTitle": "DISCLAIMER",
+    "disclaimerNote": "*After Initial Payment. Terms Apply.",
+    "disclaimerBody": "Any results or sales figures stated on this page and in the training are the personal results of the individuals referenced. Please understand our results are not typical, we are not implying you will achieve similar results, or even create any earnings for yourself. We are using these references for example purposes only. Your results will vary and depend on many deciding factors, such as (but not limited to), your background, experience, and commitment. All business entails risk as well as huge effort and action. If you're not willing to accept that, please DO NOT SIGN UP FOR THIS TRAINING.",
+    "rightsPrefix": "© 2024 Epoxy Master. All rights reserved. | Developed by"
+  },
+  "coursePage": {
+    "enrollmentFee": "Enrollment Fee",
+    "off": "OFF",
+    "limitedOffer": "Limited-time offer",
+    "certificateCompletion": "Certificate on completion",
+    "keyHighlights": "Key Highlights",
+    "whatYouGet": "What You Get",
+    "included": "Included",
+    "inCourseTag": "In course",
+    "notIncluded": "Not included",
+    "excludedTag": "Excluded",
+    "emptyTopics": "Course topics will be shared soon.",
+    "sidebarEyebrow": "Course Details",
+    "duration": "Duration",
+    "certificate": "Certificate",
+    "includedStatus": "Included",
+    "format": "Format",
+    "handsOn": "Hands-on",
+    "limitedSeats": "Limited Seats Available",
+    "previewEyebrow": "Course preview",
+    "previewHeading": "See what you’ll learn",
+    "previewSub": "Watch a short preview of the training before you enroll.",
+    "whyTrainEyebrow": "Why Train With Us",
+    "whyTrainHeading": "Built for Real-World Results",
+    "finalHeading": "Ready to Transform Your Career?",
+    "finalDesc": "Join a trusted epoxy training academy and turn craft into a thriving business.",
+    "benefits": [
+      {
+        "title": "Practical Skills",
+        "description": "Gain real-world epoxy expertise through focused, hands-on training."
+      },
+      {
+        "title": "Quality Materials",
+        "description": "Learn tools, product selection, and proper material handling."
+      },
+      {
+        "title": "Business Growth",
+        "description": "Build confidence for estimates, clients, and new opportunities."
+      },
+      {
+        "title": "Safe Practices",
+        "description": "Follow industry-standard preparation and safety protocols."
+      }
+    ]
+  }
+}
